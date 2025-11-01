@@ -1,0 +1,39 @@
+{
+  "name": "SuperClaude Framework",
+  "version": "4.1.6",
+  "description": "A meta-programming configuration framework that transforms Claude Code into a structured development platform through behavioral instruction injection and component orchestration. Features PM Agent for confidence-driven development, Deep Research for autonomous web research, and Repository Indexing for 94% token reduction.",
+  "author": {
+    "name": "SuperClaude Org",
+    "url": "https://github.com/SuperClaude-Org/SuperClaude_Framework"
+  },
+  "repository": "https://github.com/SuperClaude-Org/SuperClaude_Framework",
+  "homepage": "https://github.com/SuperClaude-Org/SuperClaude_Framework",
+  "license": "MIT",
+  "keywords": ["ai", "claude", "automation", "framework", "development", "pm-agent", "research", "indexing"],
+  "categories": [
+    "Development Tools",
+    "AI Assistance",
+    "Code Management"
+  ],
+  "features": [
+    "PM Agent with ≥90% confidence threshold for pre-execution validation",
+    "Deep Research with adaptive planning and multi-hop reasoning",
+    "Repository Indexing with 94% token reduction (58K → 3K)",
+    "16 specialized AI agents for domain expertise",
+    "7 behavioral modes for different development contexts",
+    "MCP server integration (Tavily, Serena, Sequential, Context7, etc.)",
+    "Session persistence and cross-session learning",
+    "Automatic coordination based on context"
+  ],
+  "requirements": {
+    "python": ">=3.10",
+    "claude_code": ">=1.0.0"
+  },
+  "documentation": "https://github.com/SuperClaude-Org/SuperClaude_Framework#readme",
+  "changelog": "https://github.com/SuperClaude-Org/SuperClaude_Framework/blob/main/CHANGELOG.md",
+  "support": {
+    "issues": "https://github.com/SuperClaude-Org/SuperClaude_Framework/issues",
+    "discussions": "https://github.com/SuperClaude-Org/SuperClaude_Framework/discussions"
+  }
+}
+

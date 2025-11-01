@@ -1,0 +1,48 @@
+{
+  "name": "{{plugin_name}}",
+  "version": "{{plugin_version}}",
+  "description": "{{plugin_description}}",
+  "author": "{{author_name}}",
+  "homepage": "{{homepage_url}}",
+  "repository": "{{repository_url}}",
+  "license": "{{license}}",
+  "keywords": {{keywords_json}},
+  "commands": [
+    {
+      "name": "pm",
+      "description": "PM Agent: Confidence-driven orchestration with pre-execution checks and systematic documentation",
+      "file": "plugins/superclaude/commands/agent.md"
+    },
+    {
+      "name": "research",
+      "description": "Deep Research: Autonomous web research with adaptive planning and multi-hop reasoning",
+      "file": "plugins/superclaude/commands/research.md"
+    },
+    {
+      "name": "index-repo",
+      "description": "Repository Indexing: Generate PROJECT_INDEX with 94% token reduction (58K → 3K)",
+      "file": "plugins/superclaude/commands/index-repo.md"
+    }
+  ],
+  "agents": [
+    {
+      "name": "deep-research",
+      "file": "plugins/superclaude/agents/deep-research.md"
+    },
+    {
+      "name": "repo-index",
+      "file": "plugins/superclaude/agents/repo-index.md"
+    },
+    {
+      "name": "self-review",
+      "file": "plugins/superclaude/agents/self-review.md"
+    }
+  ],
+  "hooks": "plugins/superclaude/hooks/hooks.json",
+  "skills": [
+    {
+      "name": "confidence-check",
+      "directory": "plugins/superclaude/skills/confidence-check"
+    }
+  ]
+}

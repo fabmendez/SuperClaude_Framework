@@ -5,7 +5,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "./scripts/session-init.sh",
+            "command": "plugins/superclaude/scripts/session-init.sh",
             "timeout": 10
           }
         ]

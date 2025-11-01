@@ -1,0 +1,38 @@
+{
+  "name": "{{marketplace_name}}",
+  "version": "{{plugin_version}}",
+  "description": "{{marketplace_description}}",
+  "author": {
+    "name": "{{author_name}}",
+    "url": "{{homepage_url}}"
+  },
+  "repository": "{{repository_url}}",
+  "homepage": "{{homepage_url}}",
+  "license": "{{license}}",
+  "keywords": {{keywords_json}},
+  "categories": [
+    "Development Tools",
+    "AI Assistance",
+    "Code Management"
+  ],
+  "features": [
+    "PM Agent with ≥90% confidence threshold for pre-execution validation",
+    "Deep Research with adaptive planning and multi-hop reasoning",
+    "Repository Indexing with 94% token reduction (58K → 3K)",
+    "16 specialized AI agents for domain expertise",
+    "7 behavioral modes for different development contexts",
+    "MCP server integration (Tavily, Serena, Sequential, Context7, etc.)",
+    "Session persistence and cross-session learning",
+    "Automatic coordination based on context"
+  ],
+  "requirements": {
+    "python": ">=3.10",
+    "claude_code": ">=1.0.0"
+  },
+  "documentation": "{{homepage_url}}#readme",
+  "changelog": "{{repository_url}}/blob/main/CHANGELOG.md",
+  "support": {
+    "issues": "{{repository_url}}/issues",
+    "discussions": "{{repository_url}}/discussions"
+  }
+}

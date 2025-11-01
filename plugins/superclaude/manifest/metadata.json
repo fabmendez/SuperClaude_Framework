@@ -1,0 +1,21 @@
+{
+  "plugin_name": "SuperClaude",
+  "plugin_version": "4.1.6",
+  "plugin_description": "Transform Claude Code into a structured development platform with PM Agent orchestration, Deep Research, and Repository Indexing",
+  "author_name": "SuperClaude Org",
+  "homepage_url": "https://github.com/SuperClaude-Org/SuperClaude_Framework",
+  "repository_url": "https://github.com/SuperClaude-Org/SuperClaude_Framework",
+  "license": "MIT",
+  "keywords": [
+    "ai",
+    "claude",
+    "automation",
+    "framework",
+    "development",
+    "pm-agent",
+    "research",
+    "indexing"
+  ],
+  "marketplace_name": "SuperClaude Framework",
+  "marketplace_description": "A meta-programming configuration framework that transforms Claude Code into a structured development platform through behavioral instruction injection and component orchestration. Features PM Agent for confidence-driven development, Deep Research for autonomous web research, and Repository Indexing for 94% token reduction."
+}
