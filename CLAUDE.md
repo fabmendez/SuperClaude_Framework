@@ -37,8 +37,9 @@ hooks/hooks.json         # SessionStart auto-activation config
 src/superclaude/         # Pytest plugin + CLI tools
 ├── pytest_plugin.py     # Auto-loaded pytest integration
 ├── pm_agent/            # confidence.py, self_check.py, reflexion.py
+├── agency/              # agent.py, parser.py, loader.py, manager.py (Agency Agents)
 ├── execution/           # parallel.py, reflection.py, self_correction.py
-└── cli/                 # main.py, doctor.py, install_skill.py
+└── cli/                 # main.py, doctor.py, install_skill.py, agents.py
 
 # Command Definitions
 commands/                # Plugin command markdown files
@@ -118,6 +119,24 @@ Registered via `pyproject.toml` entry point, automatically available after insta
 - 3.5x faster than sequential execution
 - Automatic dependency analysis
 - Example: [Read files in parallel] → Analyze → [Edit files in parallel]
+
+### Agency Agents (NEW)
+
+**Specialized AI agent personalities** (src/superclaude/agency/):
+- 9+ curated expert agents across engineering, design, testing, project management
+- Dynamic loading from multiple directories (built-in, user, project)
+- Search, filter, and activate specialized personas for different tasks
+- CLI: `superclaude agents list|search|show|activate`
+- Each agent has unique personality, workflows, deliverables, and success metrics
+
+**Available agents**:
+- 🎨 Frontend Developer, 💎 Senior Developer, 🤖 AI Engineer
+- 🎯 UI Designer, 🏛️ UX Architect
+- 📸 Evidence Collector, 🔍 Reality Checker
+- 👔 Senior Project Manager
+- 🎭 Agents Orchestrator (multi-agent workflows)
+
+**See**: `docs/user-guide/agency-agents.md` for complete guide
 
 ### TypeScript Plugins (v2.0)
 

@@ -114,5 +114,10 @@ def version():
     click.echo(f"SuperClaude version {__version__}")
 
 
+# Add agents command group
+from .agents import agents
+main.add_command(agents)
+
+
 if __name__ == "__main__":
     main()
